@@ -1,8 +1,17 @@
 Welcome to the p5_notice wiki!
 # 会计学
-* 第一次作业：
-* 第二次作业：
-* 第三次作业：
+## 作业
+* 第一周：Exercise1.7Problem2.1A，2.3A   【截止时间：待定】
+* 第二周：Exercise 3.7,Problem 3.4A(b,c,d,e)
+* 第三周：Exercise 4.14，Problem 4.5A
+* 第四周：Exercise 6.4，Problem 6.1A，6.5ª，Case2
+* 第五周：Brief Exercise 7.4，Exercise 7.5，Problem 7.4A，7.7A
+* 第六周：Exercise 8.6，Problem 8.1A
+* 第七周：Exercise 9.2，9.6，Problem 9.3A
+* 第八周：Exercise 10.10 (a,b,c)，Problem 10.6A (a,b)
+* 第九周：Exercise 12.5，12.7，Problem12.6A，Case3
+* 第十周：Exercise 14.5，Problem 14.7A，14.9A，Case4
+
 # 营销学
 * 第一次作业：
 * 第二次作业：
