@@ -1,21 +1,23 @@
 P5班各科目作业分配和时间：
-# 会计学
-* 第一周：Exercise1.7Problem2.1A，2.3A   【截止时间：待定】
-* 第二周：Exercise 3.7,Problem 3.4A(b,c,d,e)
-* 第三周：Exercise 4.14，Problem 4.5A
-* 第四周：Exercise 6.4，Problem 6.1A，6.5ª，Case2
-* 第五周：Brief Exercise 7.4，Exercise 7.5，Problem 7.4A，7.7A
-* 第六周：Exercise 8.6，Problem 8.1A
-* 第七周：Exercise 9.2，9.6，Problem 9.3A
-* 第八周：Exercise 10.10 (a,b,c)，Problem 10.6A (a,b)
-* 第九周：Exercise 12.5，12.7，Problem12.6A，Case3
-* 第十周：Exercise 14.5，Problem 14.7A，14.9A，Case4
+# 会计学 【**具体按照老师教学进度进行**】
+* 1：Exercise1.7Problem2.1A，2.3A   【截止时间：待定】
+* 2：Exercise 3.7,Problem 3.4A(b,c,d,e)
+* 3：Exercise 4.14，Problem 4.5A
+* 4：Exercise 6.4，Problem 6.1A，6.5ª，Case2
+* 5：Brief Exercise 7.4，Exercise 7.5，Problem 7.4A，7.7A
+* 6：Exercise 8.6，Problem 8.1A
+* 7：Exercise 9.2，9.6，Problem 9.3A
+* 8：Exercise 10.10 (a,b,c)，Problem 10.6A (a,b)
+* 9：Exercise 12.5，12.7，Problem12.6A，Case3
+* 10：Exercise 14.5，Problem 14.7A，14.9A，Case4
 
 # 营销学
 * 个人作业：
 * 小组作业：
 # 组织行为学
-* 个人作业：4个案例选择自己感兴趣的交分析材料，1000字以内，作业提交邮箱：leadership2019@163.com
+* 个人作业：
+   1. 4个案例选择自己感兴趣的交分析材料，1000字以内，作业提交邮箱：leadership2019@163.com
+   2. 5个小组案例里面除了自己小组案例再选一个写，1000字以内？，作业提交邮箱：leadership2019@163.com
 * 小组作业：【2019.11.16号晚上展示】
     1. victory冲冲冲 vs 天天向上组。案例：江苏民企招聘外企高管：派龙的橄榄枝
     2. 王之队 vs 20190916 案例：心相近，习相远。问心公司的创业成员为何最终分道扬镳。
